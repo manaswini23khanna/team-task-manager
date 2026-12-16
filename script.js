@@ -12,7 +12,9 @@ function addTask() {
 
     const item = document.createElement("li");
     item.textContent = task;
-
+    item.addEventListener("click", function () {
+    item.style.textDecoration = "line-through";
+});
     list.appendChild(item);
 
     input.value = "";
